@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pragathi Dadigamuwa | Commercial Development Portfolio</title>
+<meta name="description" content="Commercial development portfolio: NPD launches, range gaps, selling stories and the numbers behind the shelf, shown through illustrative work samples based on New Zealand FMCG retail and global product development experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1b2430; --ink-2:#3d4756; --muted:#6b7480;
+    --paper:#f7f4ee; --card:#ffffff; --line:#e4ddd0; --line-2:#efe9de;
+    --amber:#b8681a; --amber-soft:#f6e7d3; --teal:#2f6f6a; --teal-soft:#e3efed;
+    --red:#b3412e; --red-soft:#f8e1dc; --green:#2f6f3e; --green-soft:#e2f0e5;
+    --radius:14px;
+    --display:"Fraunces", Georgia, "Times New Roman", serif;
+    --body:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--amber)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:20;background:rgba(247,244,238,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+  nav .name{font-family:var(--display);font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;white-space:nowrap}
+  nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:14px}
+  nav ul a{color:var(--ink-2);text-decoration:none}
+  nav ul a:hover{color:var(--amber)}
+
+  /* hero */
+  .hero{padding:64px 0 40px}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+  .eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);font-weight:600;margin:0 0 14px}
+  h1{font-family:var(--display);font-weight:700;font-size:clamp(40px,6vw,64px);line-height:1.04;margin:0 0 20px;letter-spacing:-.01em}
+  .lede{font-size:19px;color:var(--ink-2);margin:0 0 28px;max-width:34em}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--ink)}
+  .btn.primary{background:var(--ink);color:#fff}
+  .btn.primary:hover{background:var(--amber);border-color:var(--amber)}
+  .btn.ghost{color:var(--ink)}
+  .btn.ghost:hover{border-color:var(--amber);color:var(--amber)}
+
+  /* about-the-examples strip */
+  .disclose{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px dashed var(--amber);border-radius:12px;padding:14px 18px;margin-top:30px;font-size:14.5px;color:var(--ink-2)}
+  .disclose b{color:var(--ink)}
+  .disclose svg{flex:none;margin-top:3px}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:24px 0 0}
+  .stat{padding:24px 20px;border-right:1px solid var(--line)}
+  .stat:last-child{border-right:0}
+  .stat b{display:block;font-family:var(--display);font-size:34px;line-height:1.1;color:var(--ink)}
+  .stat span{font-size:14px;color:var(--muted)}
+
+  /* sections */
+  section{padding:72px 0 8px}
+  .sec-head{display:grid;grid-template-columns:90px 1fr;gap:8px 24px;margin-bottom:32px}
+  .num{font-family:var(--display);font-size:44px;color:var(--amber);line-height:1}
+  h2{font-family:var(--display);font-size:clamp(28px,3.4vw,38px);line-height:1.15;margin:0 0 10px}
+  .sec-head p{margin:0;color:var(--ink-2);max-width:46em}
+
+  /* fit table */
+  .fit{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 1px 0 var(--line)}
+  .fit th,.fit td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+  .fit th{background:var(--ink);color:#fff;font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+  .fit tr:last-child td{border-bottom:0}
+  .fit td:first-child{font-weight:600;width:32%}
+  .fit td:last-child{width:110px;white-space:nowrap}
+  .fit a{font-weight:600;text-decoration:none}
+
+  /* sample cards */
+  .grid{display:grid;gap:22px}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 1px 0 var(--line),0 10px 24px -20px rgba(27,36,48,.5);display:flex;flex-direction:column}
+  .card.wide{grid-column:1/-1}
+  .card .txt{padding:16px 20px 20px}
+  .tag{display:inline-block;font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);background:var(--teal-soft);padding:3px 9px;border-radius:999px;margin-bottom:8px}
+  .card h3{font-family:var(--display);font-size:20px;line-height:1.25;margin:0 0 6px}
+  .card p{margin:0;font-size:14.5px;color:var(--ink-2)}
+  .card p + p{margin-top:8px}
+  .split{display:grid;grid-template-columns:1.35fr 1fr}
+  .split .mock{border-bottom:0;border-right:1px solid var(--line)}
+
+  /* the mocked-up document area */
+  .mock{background:#f3efe7;background-image:radial-gradient(#e2dace 1px,transparent 1px);background-size:14px 14px;padding:18px;border-bottom:1px solid var(--line)}
+  .sheet{background:#fff;border-radius:8px;box-shadow:0 1px 2px rgba(27,36,48,.08),0 8px 20px -14px rgba(27,36,48,.35);overflow:hidden}
+  .sheet-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line-2);background:#fcfbf8}
+  .sheet-head strong{font-size:13px;font-weight:600;color:var(--ink)}
+  .sheet-head small{display:block;font-size:11.5px;color:var(--muted);font-weight:400}
+  .ex{flex:none;font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);border:1px dashed var(--amber);padding:2px 8px;border-radius:999px;white-space:nowrap}
+  .sheet-body{padding:12px 14px 14px}
+  .scroll{overflow-x:auto}
+
+  table.mini{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums;line-height:1.4}
+  table.mini th{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;text-align:left;padding:6px 8px;border-bottom:1.5px solid var(--line);white-space:nowrap}
+  table.mini td{padding:7px 8px;border-bottom:1px solid var(--line-2);vertical-align:top;color:var(--ink)}
+  table.mini tr:last-child td{border-bottom:0}
+  table.mini .r{text-align:right}
+  table.mini .c{text-align:center}
+  table.mini tr.total td{font-weight:600;border-top:1.5px solid var(--line);background:#fcfbf8}
+  table.mini tr.flag td{background:var(--red-soft)}
+  table.mini tr.best td.gp{background:var(--green-soft);font-weight:600}
+  table.mini td.low{color:var(--red);font-weight:600}
+  .grp td{font-size:11px;font-weight:600;color:var(--teal);background:#f6faf9;letter-spacing:.04em;text-transform:uppercase}
+
+  .pill{display:inline-block;font-size:10.5px;font-weight:600;padding:2px 7px;border-radius:999px;white-space:nowrap}
+  .ok{background:var(--green-soft);color:var(--green)}
+  .warn{background:var(--amber-soft);color:#8a4b0e}
+  .bad{background:var(--red-soft);color:var(--red)}
+  .tick{color:var(--green);font-weight:700}
+  .cross{color:var(--red);font-weight:700}
+
+  .bar-cell{display:flex;align-items:center;gap:8px}
+  .bar-cell i{display:block;height:8px;border-radius:4px;background:var(--teal)}
+  .up{color:var(--green);font-weight:600}
+  .down{color:var(--red);font-weight:600}
+
+  .insight{margin-top:14px;padding:14px 16px;background:var(--amber-soft);border-left:4px solid var(--amber);border-radius:8px;font-size:14.5px;color:var(--ink)}
+  .rec{margin-top:12px;border:1.5px solid var(--teal);border-radius:8px;padding:10px 12px;font-size:12.5px}
+  .rec b{color:var(--teal);font-size:11px;letter-spacing:.06em;text-transform:uppercase;display:block;margin-bottom:4px}
+  .rec ol{margin:0;padding-left:18px}
+  .rec li{margin:2px 0}
+
+  /* one-pager */
+  .onepager{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:12.5px}
+  .onepager div{background:#fcfbf8;border:1px solid var(--line-2);border-radius:6px;padding:9px 10px}
+  .onepager h5{margin:0 0 3px;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--amber)}
+  .onepager p{margin:0;font-size:12.5px;color:var(--ink);line-height:1.45}
+  .onepager .full{grid-column:1/-1}
+
+  /* checklist (hero) */
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+  .kpis div{background:#fcfbf8;border:1px solid var(--line-2);border-radius:6px;padding:8px 10px}
+  .kpis b{display:block;font-family:var(--display);font-size:20px;line-height:1.1}
+  .kpis span{font-size:11px;color:var(--muted)}
+  .checklist{list-style:none;margin:0;padding:0;font-size:13px}
+  .checklist li{display:grid;grid-template-columns:62px 1fr auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line-2)}
+  .checklist li:last-child{border-bottom:0}
+  .checklist .when{font-size:11px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+  .hero .sheet{box-shadow:0 18px 40px -18px rgba(27,36,48,.45)}
+
+  /* email */
+  .email{font-size:12.5px;border:1px solid var(--line-2);border-radius:6px;margin-top:12px;overflow:hidden}
+  .email .hdr{background:#fcfbf8;padding:7px 10px;border-bottom:1px solid var(--line-2);color:var(--muted)}
+  .email .hdr b{color:var(--ink);font-weight:600}
+  .email .msg{padding:9px 10px;color:var(--ink);line-height:1.5}
+
+  /* gantt */
+  .gantt{display:grid;grid-template-columns:104px repeat(16,1fr);font-size:11px;row-gap:6px;align-items:center;min-width:400px}
+  .gantt .wk{font-size:9.5px;color:var(--muted);text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+  .gantt .lbl{grid-column:1;color:var(--ink);padding-right:8px;line-height:1.25}
+  .gantt .b{height:14px;border-radius:4px;background:var(--teal)}
+  .gantt .b.done{background:#9cc3be}
+  .gantt .b.risk{background:var(--amber)}
+  .gantt .b.ms{background:var(--ink);width:14px;height:14px;transform:rotate(45deg);border-radius:2px;justify-self:center}
+  .legend{display:flex;flex-wrap:wrap;gap:14px;font-size:11px;color:var(--muted);margin-top:10px}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:s;background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 1px 0 var(--line);margin-bottom:22px}
+  .step{padding:22px 18px;border-right:1px solid var(--line);position:relative}
+  .step:last-child{border-right:0}
+  .step::before{counter-increment:s;content:"0" counter(s);font-family:var(--display);color:var(--amber);font-size:22px;display:block;margin-bottom:6px}
+  .step h4{margin:0 0 6px;font-size:15.5px}
+  .step p{margin:0;font-size:14px;color:var(--ink-2)}
+  .callout{margin-top:18px;font-size:14px;color:var(--ink-2);display:flex;gap:10px;align-items:flex-start}
+  .callout svg{flex:none;margin-top:3px}
+
+  /* cases */
+  .cases{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .case{background:var(--card);border-radius:var(--radius);padding:22px 24px;box-shadow:0 1px 0 var(--line)}
+  .case h3{font-family:var(--display);font-size:20px;margin:0 0 4px}
+  .case .meta{font-size:13px;color:var(--muted);margin-bottom:10px}
+  .case p{margin:0;font-size:15px;color:var(--ink-2)}
+  .case .big{font-family:var(--display);font-size:30px;color:var(--teal);display:block;line-height:1.1;margin-bottom:6px}
+
+  /* footer */
+  footer{margin-top:80px;background:var(--ink);color:#fff;padding:64px 0 40px}
+  footer h2{color:#fff;max-width:18em}
+  footer p{color:#c9cfd8}
+  footer .btn.primary{background:var(--amber);border-color:var(--amber)}
+  footer .btn.primary:hover{background:#fff;color:var(--ink);border-color:#fff}
+  footer .btn.ghost{color:#fff;border-color:#fff}
+  footer .small{font-size:12.5px;color:#9aa3af;margin-top:40px;border-top:1px solid #2e3a4a;padding-top:18px}
+
+  svg text{font-family:var(--body)}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .stat:nth-child(2){border-right:0}
+    .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+    .g2{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr}
+    .split .mock{border-right:0;border-bottom:1px solid var(--line)}
+    .steps{grid-template-columns:1fr}
+    .step{border-right:0;border-bottom:1px solid var(--line)}
+    .cases{grid-template-columns:1fr}
+    nav ul{display:none}
+    .sec-head{grid-template-columns:1fr}
+    .fit td:last-child{display:none}
+    .fit th:last-child{display:none}
+  }
+  @media (max-width:560px){
+    body{font-size:16px}
+    .mock{padding:12px}
+    .onepager{grid-template-columns:1fr}
+    .kpis{grid-template-columns:1fr 1fr 1fr}
+    .kpis b{font-size:17px}
+  }
+  @media print{
+    nav{display:none}
+    .card,.case,.sheet{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="name" href="#top">Pragathi Dadigamuwa</a>
+    <ul>
+      <li><a href="#fit">Role fit</a></li>
+      <li><a href="#launches">Launches</a></li>
+      <li><a href="#range">Range</a></li>
+      <li><a href="#numbers">Numbers</a></li>
+      <li><a href="#brandix">Product development</a></li>
+      <li><a href="#cases">Business cases</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Commercial Development Portfolio</p>
+      <h1>From sales data to shelf.</h1>
+      <p class="lede">I find where the next sale sits, then make it happen on the shelf, working with field reps and suppliers and keeping an eye on the numbers. Below are work samples showing how I did this in New Zealand FMCG retail and in global product development.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:pragathidadigamuwa15@gmail.com?subject=Commercial%20Development%20Executive">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/pragathi-dadigamuwa" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <!-- Hero sample: NPD launch plan -->
+    <div class="sheet" role="img" aria-label="Illustrative NPD launch plan for a fictional RTD 10-pack, showing opening order, deal price, display location and a week-by-week launch checklist">
+      <div class="sheet-head">
+        <div><strong>NPD launch plan</strong><small>Fictional RTD 10-pack · Lemon &amp; Lime</small></div>
+        <span class="ex">Illustrative example</span>
+      </div>
+      <div class="sheet-body">
+        <div class="kpis">
+          <div><b>12 cs</b><span>Opening order, agreed with rep</span></div>
+          <div><b>$24.99</b><span>Launch deal, 4 weeks</span></div>
+          <div><b>End-cap</b><span>Front of store, by RTD chiller</span></div>
+        </div>
+        <ul class="checklist">
+          <li><span class="when">Wk −2</span><span>Agree opening order and deal with field rep</span><span class="pill ok">Done</span></li>
+          <li><span class="when">Wk −1</span><span>Confirm POS, shelf tags and display space</span><span class="pill ok">Done</span></li>
+          <li><span class="when">Launch</span><span>Build end stack, add to shelf set, brief team</span><span class="pill ok">Done</span></li>
+          <li><span class="when">Wk 1</span><span>Check sell-through and reorder before stock runs low</span><span class="pill warn">In progress</span></li>
+          <li><span class="when">Wk 4</span><span>Review with rep: keep, re-space or step down</span><span class="pill" style="background:#eef0f3;color:var(--muted)">Planned</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap" style="display:block">
+    <div class="disclose">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#b8681a" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg>
+      <div><b>About the work samples.</b> Every sample on this page is a recreation with made-up products, suppliers and figures. Each one shows a task I actually did at Big Barrel (2026) or Brandix (2023–2025), without sharing store photos or anyone's confidential data.</div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>5+</b><span>FMCG field reps worked with: Lion, Suntory Oceania, Asahi, Hancock, Mission</span></div>
+      <div class="stat"><b>200+</b><span>product lines kept accurate through stocktakes</span></div>
+      <div class="stat"><b>1,000+</b><span>online orders managed through nopCommerce</span></div>
+      <div class="stat"><b>30+</b><span>styles taken to bulk orders of 10,000+ units each</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="fit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">→</div>
+      <div>
+        <h2>What the role asks for, and where to see it</h2>
+        <p>Each line below is from the Commercial Development Executive brief, matched to a work sample on this page.</p>
+      </div>
+    </div>
+    <table class="fit">
+      <thead><tr><th>The role asks for</th><th>My evidence</th><th>See</th></tr></thead>
+      <tbody>
+        <tr><td>White space and distribution gaps</td><td>Spotted range gaps from sales reports and customer requests, pitched them to the store manager and supplier reps, and got new lines ranged across RTD, whisky and brandy.</td><td><a href="#range">Range →</a></td></tr>
+        <tr><td>NPD launches into the sales organisation</td><td>Supported supplier launches in store: launch displays, shelf placement and opening stock orders with field reps.</td><td><a href="#launches">Launches →</a></td></tr>
+        <tr><td>Selling stories and customer presentations</td><td>Turned supplier promotions into in-store selling stories. Built PowerPoint decks for seasonal customer calls with global brands at Brandix.</td><td><a href="#launches">Launches →</a></td></tr>
+        <tr><td>Pricing, margin and customer economics</td><td>Read supplier price tiers (cost, RRP, GP%). Built costing sheets against target cost and renegotiated price, MOQ and lead time.</td><td><a href="#numbers">Numbers →</a></td></tr>
+        <tr><td>Commercial reporting</td><td>Sales reports in Excel pivot tables, stocktake reconciliation and invoice-versus-delivery checks.</td><td><a href="#numbers">Numbers →</a></td></tr>
+        <tr><td>How field sales teams operate</td><td>Worked alongside 5+ field reps from Lion, Suntory Oceania, Asahi, Hancock and Mission on fast sellers, replenishment and display space.</td><td><a href="#launches">Launches →</a></td></tr>
+        <tr><td>Business cases with a clear recommendation</td><td>Options analysis, campaign targets and quantitative models, presented to a panel.</td><td><a href="#cases">Cases →</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ 01 LAUNCHES ============ -->
+<section id="launches">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">01</div>
+      <div>
+        <h2>Launches and selling stories</h2>
+        <p>A supplier promotion only works if shoppers notice it. With field reps and the visual merchandising team, I turned launches and consumer promotions into displays that tell one simple story at the point of purchase. These samples recreate the planning behind that work.</p>
+      </div>
+    </div>
+
+    <div class="grid g2">
+
+      <!-- Selling story -->
+      <article class="card">
+        <div class="mock">
+          <div class="sheet">
+            <div class="sheet-head"><div><strong>Selling story: new RTD flavour</strong><small>One page for the store team</small></div><span class="ex">Illustrative example</span></div>
+            <div class="sheet-body">
+              <div class="onepager">
+                <div><h5>Why it will sell</h5><p>Citrus is the fastest-growing RTD flavour in our sales report. The 10-pack fills a gap between our 4-pack and 12-pack options.</p></div>
+                <div><h5>Who buys it</h5><p>Weekend shoppers buying for gatherings, who already buy the brand's original flavour.</p></div>
+                <div><h5>The deal</h5><p>$24.99 for four weeks, then back to RRP. A consumer competition runs on neck tags.</p></div>
+                <div><h5>Where it goes</h5><p>The end-cap next to the RTD chiller, plus a block in its home bay, next to the original flavour.</p></div>
+                <div class="full"><h5>What to say at the counter</h5><p>"It's new this month and on deal. If you like the original, try the lemon and lime."</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="txt"><span class="tag">Selling story</span><h3>One story, told the same way everywhere</h3><p>I turned supplier launch information into a short brief the team could use on the floor, so the display, the shelf tag and the conversation at the counter all said the same thing.</p></div>
+      </article>
+
+      <!-- End-cap plan -->
+      <article class="card">
+        <div class="mock">
+          <div class="sheet">
+            <div class="sheet-head"><div><strong>End-cap display plan</strong><small>Front view · launch weeks 1–4</small></div><span class="ex">Illustrative example</span></div>
+            <div class="sheet-body">
+              <svg viewBox="0 0 360 250" width="100%" role="img" aria-label="Diagram of an end-cap display: header card at top, new flavour on the eye-level shelf, original flavour below, stock on the base, with numbered callouts">
+                <rect x="70" y="8" width="180" height="34" rx="4" fill="#1b2430"/>
+                <text x="160" y="30" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">NEW · Lemon &amp; Lime</text>
+                <rect x="60" y="48" width="200" height="190" fill="none" stroke="#c9bfae" stroke-width="2"/>
+                <!-- shelf 1 eye level: new flavour -->
+                <g fill="#f6e7d3" stroke="#b8681a" stroke-width="1.2">
+                  <rect x="70" y="58" width="42" height="46" rx="3"/><rect x="116" y="58" width="42" height="46" rx="3"/><rect x="162" y="58" width="42" height="46" rx="3"/><rect x="208" y="58" width="42" height="46" rx="3"/>
+                </g>
+                <line x1="60" y1="108" x2="260" y2="108" stroke="#c9bfae" stroke-width="3"/>
+                <rect x="138" y="96" width="44" height="14" rx="2" fill="#b3412e"/><text x="160" y="106.5" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">$24.99</text>
+                <!-- shelf 2: original flavour -->
+                <g fill="#e3efed" stroke="#2f6f6a" stroke-width="1.2">
+                  <rect x="70" y="116" width="42" height="46" rx="3"/><rect x="116" y="116" width="42" height="46" rx="3"/><rect x="162" y="116" width="42" height="46" rx="3"/><rect x="208" y="116" width="42" height="46" rx="3"/>
+                </g>
+                <line x1="60" y1="166" x2="260" y2="166" stroke="#c9bfae" stroke-width="3"/>
+                <!-- base: stock cases -->
+                <g fill="#efe9de" stroke="#b9ad99" stroke-width="1.2">
+                  <rect x="70" y="174" width="88" height="56" rx="3"/><rect x="162" y="174" width="88" height="56" rx="3"/>
+                </g>
+                <text x="114" y="206" text-anchor="middle" font-size="10" fill="#6b7480">Back-up cases</text>
+                <text x="206" y="206" text-anchor="middle" font-size="10" fill="#6b7480">Back-up cases</text>
+                <!-- callouts -->
+                <g font-size="10.5" fill="#1b2430">
+                  <circle cx="278" cy="25" r="9" fill="#b8681a"/><text x="278" y="29" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+                  <circle cx="278" cy="81" r="9" fill="#b8681a"/><text x="278" y="85" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+                  <circle cx="278" cy="139" r="9" fill="#b8681a"/><text x="278" y="143" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+                  <circle cx="278" cy="202" r="9" fill="#b8681a"/><text x="278" y="206" text-anchor="middle" fill="#fff" font-weight="700">4</text>
+                  <text x="292" y="29">Header</text>
+                  <text x="292" y="85">New, eye</text><text x="292" y="97">level</text>
+                  <text x="292" y="143">Original</text><text x="292" y="155">flavour</text>
+                  <text x="292" y="206">Stock so</text><text x="292" y="218">it stays full</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="txt"><span class="tag">NPD launch</span><h3>Planning the launch display</h3><p>New flavour at eye level with the deal price, the original flavour below it so shoppers can trade across, and back-up stock in the base so the display never looks empty. This is how I set up launch stacks with reps and the visual merchandising team.</p></div>
+      </article>
+
+      <!-- Promo-to-shelf check -->
+      <article class="card">
+        <div class="mock">
+          <div class="sheet">
+            <div class="sheet-head"><div><strong>Mailer-to-shelf check</strong><small>Week before the promo goes live</small></div><span class="ex">Illustrative example</span></div>
+            <div class="sheet-body scroll">
+              <table class="mini">
+                <thead><tr><th>Mailer line</th><th class="r">Stock</th><th class="c">Ticket</th><th class="c">Space</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td>Bourbon 700ml gift pack</td><td class="r">36</td><td class="c tick">✓</td><td class="c tick">✓</td><td><span class="pill ok">Ready</span></td></tr>
+                  <tr><td>RTD 10-pack, new flavour</td><td class="r">48</td><td class="c tick">✓</td><td class="c tick">✓</td><td><span class="pill ok">Ready</span></td></tr>
+                  <tr class="flag"><td>Single malt 12YO</td><td class="r">4</td><td class="c tick">✓</td><td class="c tick">✓</td><td><span class="pill bad">Low stock</span></td></tr>
+                  <tr><td>Sparkling wine 750ml</td><td class="r">60</td><td class="c cross">✗</td><td class="c tick">✓</td><td><span class="pill warn">Ticket due</span></td></tr>
+                  <tr><td>Craft beer mix &amp; match</td><td class="r">72</td><td class="c tick">✓</td><td class="c tick">✓</td><td><span class="pill ok">Ready</span></td></tr>
+                </tbody>
+              </table>
+              <div class="rec"><b>Actions</b><ol><li>Single malt: raise extra stock with the rep today.</li><li>Sparkling: print tickets before Thursday.</li></ol></div>
+            </div>
+          </div>
+        </div>
+        <div class="txt"><span class="tag">Promo execution</span><h3>Every mailer line ready before day one</h3><p>Before a promotion started, I checked that each advertised line had stock, a shelf ticket and display space, and I sorted out any gaps with the rep or the team.</p></div>
+      </article>
+
+      <!-- Rep visit log -->
+      <article class="card">
+        <div class="mock">
+          <div class="sheet">
+            <div class="sheet-head"><div><strong>Field rep visit notes</strong><small>Agreed actions, by supplier</small></div><span class="ex">Illustrative example</span></div>
+            <div class="sheet-body scroll">
+              <table class="mini">
+                <thead><tr><th>Rep</th><th>Topic</th><th>Agreed action</th><th>Owner</th></tr></thead>
+                <tbody>
+                  <tr><td style="white-space:nowrap">Supplier A<br><small style="color:var(--muted)">RTD</small></td><td>Fast seller running out mid-week</td><td>Raise standing order from 6 to 8 cases</td><td>Me</td></tr>
+                  <tr><td style="white-space:nowrap">Supplier B<br><small style="color:var(--muted)">Spirits</small></td><td>Gift-pack season</td><td>Move gift packs to a front display from week 1</td><td>Rep + me</td></tr>
+                  <tr><td style="white-space:nowrap">Supplier C<br><small style="color:var(--muted)">Wine</small></td><td>Neck-tag competition</td><td>Tag every facing, refresh tags weekly</td><td>Team</td></tr>
+                  <tr><td style="white-space:nowrap">Supplier D<br><small style="color:var(--muted)">Beer</small></td><td>New zero-alc line</td><td>Range 1 SKU and review after 6 weeks</td><td>Store mgr</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="txt"><span class="tag">Field sales</span><h3>Working with reps</h3><p>I worked with reps from Lion, Suntory Oceania, Asahi, Hancock and Mission on fast sellers, replenishment and display space. The supplier names here are generic, but the kinds of conversations are real.</p></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 RANGE ============ -->
+<section id="range">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">02</div>
+      <div>
+        <h2>Range and category at shelf</h2>
+        <p>I analysed sales reports in Excel pivot tables and noted products customers asked for that we didn't stock. I then pitched range-gap recommendations to the store manager and supplier reps, which got new lines ranged across RTD, whisky and brandy. I also asked admin to reduce reorder quantities for slow sellers.</p>
+      </div>
+    </div>
+
+    <div class="grid g2">
+
+      <!-- Pivot + recommendation -->
+      <article class="card wide split">
+        <div class="mock">
+          <div class="sheet">
+            <div class="sheet-head"><div><strong>RTD sales by segment: pivot table</strong><small>Units, last 12 weeks vs previous 12</small></div><span class="ex">Illustrative example</span></div>
+            <div class="sheet-body scroll">
+              <table class="mini">
+                <thead><tr><th>Segment</th><th class="r">Units</th><th style="min-width:120px">Share</th><th class="r">vs prev.</th></tr></thead>
+                <tbody>
+                  <tr><td>Bourbon &amp; cola</td><td class="r">1,240</td><td><div class="bar-cell"><i style="width:68px"></i>34%</div></td><td class="r up">+4%</td></tr>
+                  <tr><td>Vodka &amp; citrus</td><td class="r">860</td><td><div class="bar-cell"><i style="width:47px"></i>24%</div></td><td class="r up">+18%</td></tr>
+                  <tr><td>Gin &amp; tonic</td><td class="r">620</td><td><div class="bar-cell"><i style="width:34px"></i>17%</div></td><td class="r up">+2%</td></tr>
+                  <tr><td>Seltzers</td><td class="r">540</td><td><div class="bar-cell"><i style="width:30px"></i>15%</div></td><td class="r up">+11%</td></tr>
+                  <tr><td>Rum &amp; cola</td><td class="r">380</td><td><div class="bar-cell"><i style="width:21px"></i>10%</div></td><td class="r down">−9%</td></tr>
+                  <tr class="total"><td>Total RTD</td><td class="r">3,640</td><td>100%</td><td class="r up">+6%</td></tr>
+                </tbody>
+              </table>
+              <table class="mini" style="margin-top:12px">
+                <thead><tr><th>Slowest lines</th><th class="r">Units / wk</th><th class="r">Reorder qty</th></tr></thead>
+                <tbody>
+                  <tr><td>Rum &amp; cola 4-pack, flavour X</td><td class="r low">1.5</td><td class="r">6 → 3</td></tr>
+                  <tr><td>Seltzer 8-pack, flavour Y</td><td class="r low">2.0</td><td class="r">6 → 3</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="txt">
+          <span class="tag">Range gap</span>
+          <h3>From pivot table to a range recommendation</h3>
+          <p>A pivot table shows where demand is growing. Customer requests show what we're missing. Put them together and you have a range recommendation the store manager and rep can say yes to.</p>
+          <div class="rec"><b>Recommendation (example)</b><ol><li>Range a citrus 10-pack: the fastest-growing segment, asked for 7 times in 4 weeks.</li><li>Cut reorder quantities on the two slowest lines to free cash and shelf space.</li><li>Review rum &amp; cola facings at the next reset.</li></ol></div>
+        </div>
+      </article>
+
+      <!-- Customer request log -->
+      <article class="card">
+        <div class="mock">
+          <div class="sheet">
+            <div class="sheet-head"><div><strong>Customer request log</strong><small>Products asked for that we don't stock</small></div><span class="ex">Illustrative example</span></div>
+            <div class="sheet-body scroll">
+              <table class="mini">
+                <thead><tr><th>Product asked for</th><th class="r">Asks / 4 wks</th><th>Next step</th></tr></thead>
+                <tbody>
+                  <tr><td>Vodka &amp; citrus 10-pack</td><td class="r">7</td><td><span class="pill ok">Pitch to rep</span></td></tr>
+                  <tr><td>Spiced rum 1L</td><td class="r">5</td><td><span class="pill ok">Pitch to mgr</span></td></tr>
+                  <tr><td>Brandy 375ml</td><td class="r">4</td><td><span class="pill warn">Watch</span></td></tr>
+                  <tr><td>Japanese whisky gift pack</td><td class="r">2</td><td><span class="pill warn">Watch</span></td></tr>
+                  <tr><td>Zero-alc gin</td><td class="r">1</td><td><span class="pill" style="background:#eef0f3;color:var(--muted)">Log only</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="txt"><span class="tag">Demand signal</span><h3>Listening at the counter</h3><p>Sales reports only show what we already sell. Writing down what customers asked for gave me evidence for white space when I pitched new lines.</p></div>
+      </article>
+
+      <!-- Bay plan -->
+      <article class="card">
+        <div class="mock">
+          <div class="sheet">
+            <div class="sheet-head"><div><strong>Whisky bay layout</strong><small>Price ladder, left to right</small></div><span class="ex">Illustrative example</span></div>
+            <div class="sheet-body">
+              <svg viewBox="0 0 360 230" width="100%" role="img" aria-label="Whisky bay diagram: four shelves with premium and gift packs on top, core sellers at eye level, entry blends below, and one-litre value on the bottom, arranged from entry to premium price left to right">
+                <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#b8681a"/></marker></defs>
+                <line x1="20" y1="14" x2="340" y2="14" stroke="#b8681a" stroke-width="2" marker-end="url(#ar)"/>
+                <text x="20" y="30" font-size="10" fill="#6b7480">Entry price</text>
+                <text x="340" y="30" font-size="10" fill="#6b7480" text-anchor="end">Premium</text>
+                <g font-size="10">
+                  <rect x="20" y="40" width="320" height="40" fill="#f6e7d3" stroke="#e4ddd0"/><text x="28" y="64" fill="#1b2430">Top: single malts &amp; gift packs, faced forward</text>
+                  <rect x="20" y="84" width="320" height="44" fill="#e3efed" stroke="#2f6f6a" stroke-width="1.5"/><text x="28" y="104" fill="#1b2430" font-weight="600">Eye level: core sellers</text><text x="28" y="118" fill="#3d4756">Best GP and fastest rate of sale</text>
+                  <rect x="20" y="132" width="320" height="40" fill="#fff" stroke="#e4ddd0"/><text x="28" y="156" fill="#1b2430">Blended whisky, brand blocks</text>
+                  <rect x="20" y="176" width="320" height="40" fill="#efe9de" stroke="#e4ddd0"/><text x="28" y="200" fill="#1b2430">Bottom: 1L value &amp; bulk</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="txt"><span class="tag">Category layout</span><h3>Bays that are easy to shop</h3><p>Brands grouped together, prices running from entry to premium, and the best sellers at eye level. I applied these principles to the RTD, whisky, white spirits and wine bays I helped manage.</p></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 NUMBERS ============ -->
+<section id="numbers">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">03</div>
+      <div>
+        <h2>The numbers behind the shelf</h2>
+        <p>Price tiers, promotional calendars, stock accuracy and invoice checks. This is the commercial detail that decides whether a good display also makes money.</p>
+      </div>
+    </div>
+
+    <div class="grid g2">
+
+      <!-- Price tiers -->
+      <article class="card wide split">
+        <div class="mock">
+          <div class="sheet">
+            <div class="sheet-head"><div><strong>Supplier trade price list: volume tiers</strong><small>Fictional craft beer supplier · cost ex GST, RRP incl. GST</small></div><span class="ex">Illustrative example</span></div>
+            <div class="sheet-body scroll">
+              <table class="mini">
+                <thead><tr><th>Tier (cases)</th><th class="r">Unit cost</th><th class="r">RRP</th><th class="r">GP%</th></tr></thead>
+                <tbody>
+                  <tr class="grp"><td colspan="4">Hazy IPA 6×330ml</td></tr>
+                  <tr class="best"><td>2–4</td><td class="r">$15.20</td><td class="r">$24.99</td><td class="r gp">30.1%</td></tr>
+                  <tr><td>5</td><td class="r">$14.70</td><td class="r">$23.99</td><td class="r">29.5%</td></tr>
+                  <tr><td>10</td><td class="r">$14.20</td><td class="r">$22.99</td><td class="r">29.0%</td></tr>
+                  <tr><td>36</td><td class="r">$13.80</td><td class="r">$21.99</td><td class="r low">27.8%</td></tr>
+                  <tr class="grp"><td colspan="4">Pilsner 12×330ml</td></tr>
+                  <tr><td>2–4</td><td class="r">$22.40</td><td class="r">$34.99</td><td class="r">26.4%</td></tr>
+                  <tr><td>5</td><td class="r">$21.60</td><td class="r">$33.99</td><td class="r">26.9%</td></tr>
+                  <tr class="best"><td>10</td><td class="r">$20.90</td><td class="r">$32.99</td><td class="r gp">27.1%</td></tr>
+                  <tr><td>36</td><td class="r">$19.80</td><td class="r">$29.99</td><td class="r low">24.1%</td></tr>
+                  <tr class="grp"><td colspan="4">Zero-alc lager 6×330ml</td></tr>
+                  <tr><td>2–4</td><td class="r">$11.10</td><td class="r">$17.99</td><td class="r">29.0%</td></tr>
+                  <tr class="best"><td>5</td><td class="r">$10.80</td><td class="r">$17.99</td><td class="r gp">31.0%</td></tr>
+                  <tr><td>10</td><td class="r">$10.50</td><td class="r">$16.99</td><td class="r">28.9%</td></tr>
+                  <tr><td>36</td><td class="r">$10.20</td><td class="r">$15.99</td><td class="r low">26.6%</td></tr>
+                </tbody>
+              </table>
+              <p style="font-size:11px;color:var(--muted);margin:8px 0 0">GP% = (RRP ÷ 1.15 − unit cost) ÷ (RRP ÷ 1.15). Green = best tier for that line.</p>
+            </div>
+          </div>
+        </div>
+        <div class="txt">
+          <span class="tag">Customer economics</span>
+          <h3>Reading supplier price tiers</h3>
+          <p>At Big Barrel I read real supplier price lists like this one, showing cost, RRP and GP% at different case tiers. The figures here are made up, but the pattern is the one I saw.</p>
+          <div class="insight"><strong>The commercial read:</strong> bigger orders lower the unit cost, but the RRP usually drops as well, so GP% doesn't automatically go up. In this example the 36-case tier has the lowest GP% on every line, and each product's best tier is different. That's why a volume deal has to be checked line by line before it goes to a customer.</div>
+        </div>
+      </article>
+
+      <!-- Promo calendar -->
+      <article class="card wide">
+        <div class="mock">
+          <div class="sheet">
+            <div class="sheet-head"><div><strong>Promotional calendar: store readiness</strong><small>Head-office schedule turned into in-store tasks</small></div><span class="ex">Illustrative example</span></div>
+            <div class="sheet-body scroll">
+              <table class="mini" style="min-width:640px">
+                <thead><tr><th>Promo type</th><th>Line</th><th class="c">Wk 1</th><th class="c">Wk 2</th><th class="c">Wk 3</th><th class="c">Wk 4</th><th class="c">Stock</th><th class="c">POS</th><th class="c">Space</th></tr></thead>
+                <tbody>
+                  <tr><td><b>Hero feature</b></td><td>Bourbon gift pack</td><td style="background:#b8681a"></td><td style="background:#b8681a"></td><td></td><td></td><td class="c tick">✓</td><td class="c tick">✓</td><td class="c tick">✓</td></tr>
+                  <tr><td><b>Mix &amp; match</b></td><td>Craft beer 2 for $40</td><td style="background:#2f6f6a"></td><td style="background:#2f6f6a"></td><td style="background:#2f6f6a"></td><td style="background:#2f6f6a"></td><td class="c tick">✓</td><td class="c tick">✓</td><td class="c tick">✓</td></tr>
+                  <tr><td><b>NPD</b></td><td>RTD 10-pack, new flavour</td><td></td><td style="background:#9cc3be"></td><td style="background:#9cc3be"></td><td style="background:#9cc3be"></td><td class="c tick">✓</td><td class="c cross">✗</td><td class="c tick">✓</td></tr>
+                  <tr><td><b>CRM mailer</b></td><td>Sparkling wine 750ml</td><td></td><td></td><td style="background:#d9a76a"></td><td style="background:#d9a76a"></td><td class="c cross">✗</td><td class="c tick">✓</td><td class="c tick">✓</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="txt"><span class="tag">Promo execution</span><h3>Running the promotional calendar</h3><p>The head-office schedule lists hero features, mix-and-match deals, NPD lines and CRM mailer items. In store, each line needs stock, point-of-sale material and shelf space before it starts. A red cross is a task still to do, not a problem.</p></div>
+      </article>
+
+      <!-- Stocktake -->
+      <article class="card">
+        <div class="mock">
+          <div class="sheet">
+            <div class="sheet-head"><div><strong>Stocktake variance report</strong><small>Counted vs on-hand in POS</small></div><span class="ex">Illustrative example</span></div>
+            <div class="sheet-body scroll">
+              <table class="mini">
+                <thead><tr><th>Line</th><th class="r">Counted</th><th class="r">On hand</th><th class="r">Var.</th><th>Likely cause</th></tr></thead>
+                <tbody>
+                  <tr class="flag"><td>RTD 10-pack A</td><td class="r">14</td><td class="r">18</td><td class="r low">−4</td><td>Short delivery not adjusted</td></tr>
+                  <tr><td>Gin 700ml B</td><td class="r">9</td><td class="r">8</td><td class="r up">+1</td><td>Scanned as wrong size</td></tr>
+                  <tr><td>Wine 750ml C</td><td class="r">22</td><td class="r">22</td><td class="r">0</td><td>—</td></tr>
+                </tbody>
+              </table>
+              <svg viewBox="0 0 300 130" width="100%" style="margin-top:12px" role="img" aria-label="Bar chart: lines with a variance fell from 38 at the first stocktake to 11 at the fourth">
+                <text x="0" y="12" font-size="10.5" font-weight="600" fill="#1b2430">Lines with a variance, per stocktake</text>
+                <line x1="0" y1="112" x2="300" y2="112" stroke="#e4ddd0"/>
+                <g fill="#2f6f6a">
+                  <rect x="20" y="36" width="44" height="76" rx="3"/>
+                  <rect x="92" y="58" width="44" height="54" rx="3"/>
+                  <rect x="164" y="74" width="44" height="38" rx="3"/>
+                  <rect x="236" y="90" width="44" height="22" rx="3"/>
+                </g>
+                <g font-size="11" font-weight="600" fill="#1b2430" text-anchor="middle">
+                  <text x="42" y="31">38</text><text x="114" y="53">27</text><text x="186" y="69">19</text><text x="258" y="85">11</text>
+                </g>
+                <g font-size="9.5" fill="#6b7480" text-anchor="middle">
+                  <text x="42" y="125">Count 1</text><text x="114" y="125">Count 2</text><text x="186" y="125">Count 3</text><text x="258" y="125">Count 4</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="txt"><span class="tag">Reporting</span><h3>Stock accuracy across 200+ lines</h3><p>I changed how we handled stock: line-by-line invoice checks, a reorganised stockroom, section-by-section counts and same-day system updates. Variances got smaller with each stocktake. The chart shows that trend with example numbers.</p></div>
+      </article>
+
+      <!-- Invoice vs delivery -->
+      <article class="card">
+        <div class="mock">
+          <div class="sheet">
+            <div class="sheet-head"><div><strong>Invoice vs delivery check</strong><small>Before the invoice is posted</small></div><span class="ex">Illustrative example</span></div>
+            <div class="sheet-body scroll">
+              <table class="mini">
+                <thead><tr><th>Line</th><th class="r">Invoiced</th><th class="r">Received</th><th class="c">Match</th></tr></thead>
+                <tbody>
+                  <tr><td>Bourbon &amp; cola 18-pack</td><td class="r">3</td><td class="r">2</td><td class="c cross">✗</td></tr>
+                  <tr><td>Vodka 1L</td><td class="r">6</td><td class="r">6</td><td class="c tick">✓</td></tr>
+                  <tr><td>Pinot noir 750ml</td><td class="r">12</td><td class="r">12</td><td class="c tick">✓</td></tr>
+                </tbody>
+              </table>
+              <div class="email">
+                <div class="hdr"><b>To:</b> supplier accounts · <b>Cc:</b> store manager<br><b>Subject:</b> Short delivery, invoice #10482</div>
+                <div class="msg">Hi team, we were invoiced for 3 cases of the bourbon &amp; cola 18-pack but received 2. Could you send a credit note for 1 case, or let us know when it will be delivered? We'll hold this line until then. Thanks, Pragathi</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="txt"><span class="tag">Supplier control</span><h3>Pay only for what arrives</h3><p>I checked supplier invoices against deliveries line by line and raised any differences with the supplier and the delivery company, so the store only paid for stock it actually received.</p></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 BRANDIX ============ -->
+<section id="brandix">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">04</div>
+      <div>
+        <h2>Before NZ: product development at Brandix</h2>
+        <p>Product Development Merchandiser, Nov 2023 – Apr 2025. I took products from customer brief to bulk delivery for Calvin Klein (PVH), Harper Wilde and Basic Resources. It's the same journey this role describes: analysis, then customer pitch, then shelf.</p>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step"><h4>Brief &amp; specs</h4><p>Customer requirements for 30+ styles across 2+ seasons.</p></div>
+      <div class="step"><h4>Cost vs target</h4><p>Excel costing sheets. I benchmarked 2–3 supplier quotes and renegotiated price, MOQ and lead time when quotes were over target.</p></div>
+      <div class="step"><h4>Present &amp; approve</h4><p>Built PowerPoint decks for seasonal customer calls and joined the calls with my supervisor to secure sign-off.</p></div>
+      <div class="step"><h4>Order control</h4><p>Final approver for 50+ purchase orders a week in PLM. Managed 10+ trim and packaging suppliers.</p></div>
+      <div class="step"><h4>Bulk delivery</h4><p>Bulk orders of 10,000+ units per style, tracked to customer deadlines on critical-path calendars.</p></div>
+    </div>
+
+    <div class="grid g2">
+
+      <!-- Costing sheet -->
+      <article class="card wide split">
+        <div class="mock">
+          <div class="sheet">
+            <div class="sheet-head"><div><strong>Trims &amp; packaging costing vs target</strong><small>Fictional style BR-2041 · USD per garment</small></div><span class="ex">Illustrative example</span></div>
+            <div class="sheet-body scroll">
+              <table class="mini" style="min-width:520px">
+                <thead><tr><th>Component</th><th class="r">Target</th><th class="r">Quote A</th><th class="r">Quote B</th><th class="r">Quote C</th><th class="r">Revised</th><th class="c">vs target</th></tr></thead>
+                <tbody>
+                  <tr><td>Woven brand label</td><td class="r">0.062</td><td class="r">0.071</td><td class="r">0.066</td><td class="r">0.074</td><td class="r"><b>0.062</b> <small style="color:var(--muted)">B</small></td><td class="c"><span class="pill ok">At</span></td></tr>
+                  <tr><td>Printed care label</td><td class="r">0.018</td><td class="r">0.021</td><td class="r">0.019</td><td class="r">0.017</td><td class="r"><b>0.017</b> <small style="color:var(--muted)">C</small></td><td class="c"><span class="pill ok">Under</span></td></tr>
+                  <tr><td>Hang tag + string</td><td class="r">0.045</td><td class="r">0.052</td><td class="r">0.049</td><td class="r">0.058</td><td class="r"><b>0.046</b> <small style="color:var(--muted)">B</small></td><td class="c"><span class="pill warn">+0.001</span></td></tr>
+                  <tr><td>Size sticker</td><td class="r">0.006</td><td class="r">0.007</td><td class="r">0.006</td><td class="r">0.008</td><td class="r"><b>0.006</b> <small style="color:var(--muted)">B</small></td><td class="c"><span class="pill ok">At</span></td></tr>
+                  <tr><td>Recycled printed polybag</td><td class="r">0.038</td><td class="r">0.044</td><td class="r">0.041</td><td class="r">0.039</td><td class="r"><b>0.037</b> <small style="color:var(--muted)">C</small></td><td class="c"><span class="pill ok">Under</span></td></tr>
+                  <tr class="total"><td>Total</td><td class="r">0.169</td><td class="r">0.195</td><td class="r">0.181</td><td class="r">0.196</td><td class="r">0.168</td><td class="c"><span class="pill ok">Under</span></td></tr>
+                </tbody>
+              </table>
+              <p style="font-size:11px;color:var(--muted);margin:8px 0 0">The best first quote per line totals 0.177, which is over target. Revised quotes came after negotiating MOQ and lead time as well as price.</p>
+            </div>
+          </div>
+        </div>
+        <div class="txt">
+          <span class="tag">Costing</span>
+          <h3>Getting quotes back to target cost</h3>
+          <p>For each style I collected 2–3 supplier quotes for labels, tags and packaging and compared them with the customer's target cost. When they came in over target, I went back to suppliers on price, MOQ and lead time. Most revised quotes ended up at or under target.</p>
+          <div class="insight"><strong>Why it matters here:</strong> it's the same discipline as checking a supplier's volume tiers. You know the target, compare the options and negotiate on more than price.</div>
+        </div>
+      </article>
+
+      <!-- T&A calendar -->
+      <article class="card">
+        <div class="mock">
+          <div class="sheet">
+            <div class="sheet-head"><div><strong>Critical path (time &amp; action)</strong><small>Fictional style BR-2041 · weeks 1–16</small></div><span class="ex">Illustrative example</span></div>
+            <div class="sheet-body scroll">
+              <div class="gantt">
+                <div></div>
+                <div class="wk">1</div><div class="wk">2</div><div class="wk">3</div><div class="wk">4</div><div class="wk">5</div><div class="wk">6</div><div class="wk">7</div><div class="wk">8</div><div class="wk">9</div><div class="wk">10</div><div class="wk">11</div><div class="wk">12</div><div class="wk">13</div><div class="wk">14</div><div class="wk">15</div><div class="wk">16</div>
+
+                <div class="lbl">Brief &amp; tech pack</div><div class="b done" style="grid-column:2 / span 2"></div>
+                <div class="lbl">Proto sample</div><div class="b done" style="grid-column:4 / span 3"></div>
+                <div class="lbl">Costing sign-off</div><div class="b done" style="grid-column:5 / span 3"></div>
+                <div class="lbl">Customer call</div><div class="b ms" style="grid-column:8"></div>
+                <div class="lbl">Trim POs approved</div><div class="b" style="grid-column:9 / span 2"></div>
+                <div class="lbl">Trims in-house</div><div class="b risk" style="grid-column:10 / span 3"></div>
+                <div class="lbl">Bulk production</div><div class="b" style="grid-column:13 / span 3"></div>
+                <div class="lbl">Ex-factory</div><div class="b ms" style="grid-column:17"></div>
+              </div>
+              <div class="legend"><span><i style="background:#9cc3be"></i>Done</span><span><i style="background:#2f6f6a"></i>Planned</span><span><i style="background:#b8681a"></i>At risk: hang tags late, chased supplier</span><span><i style="background:#1b2430"></i>Milestone</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="txt"><span class="tag">Critical path</span><h3>Keeping bulk on time</h3><p>I managed time-and-action calendars for my styles, chased late trim orders and flagged risks early so bulk could still leave the factory on the customer's date.</p></div>
+      </article>
+
+      <!-- PO check -->
+      <article class="card">
+        <div class="mock">
+          <div class="sheet">
+            <div class="sheet-head"><div><strong>PO approval check</strong><small>System PO vs approved artwork</small></div><span class="ex">Illustrative example</span></div>
+            <div class="sheet-body scroll">
+              <table class="mini">
+                <thead><tr><th>Check</th><th>PO says</th><th>Should be</th><th class="c">OK</th></tr></thead>
+                <tbody>
+                  <tr><td>Supplier</td><td>Approved list</td><td>Approved list</td><td class="c tick">✓</td></tr>
+                  <tr><td>Artwork version</td><td>v2</td><td>v3 (customer approved)</td><td class="c cross">✗</td></tr>
+                  <tr><td>Quantity + 3% buffer</td><td>12,360</td><td>12,360</td><td class="c tick">✓</td></tr>
+                  <tr><td>Colour code</td><td>BLK-001</td><td>BLK-001</td><td class="c tick">✓</td></tr>
+                  <tr><td>Price</td><td>0.062</td><td>0.062</td><td class="c tick">✓</td></tr>
+                </tbody>
+              </table>
+              <div class="rec" style="border-color:var(--red)"><b style="color:var(--red)">Held, not approved</b>Sent back to the merchant to update the artwork reference to v3 before release.</div>
+            </div>
+          </div>
+        </div>
+        <div class="txt"><span class="tag">Order control</span><h3>The last check before money is spent</h3><p>POs were created automatically in PLM, but trims and labels couldn't go ahead without my approval. I checked each one against the approved supplier list, the artwork and the order quantity, and held any that didn't match.</p></div>
+      </article>
+
+    </div>
+
+    <p class="callout"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#b8681a" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>These samples use a made-up style and figures. Real customer artwork, tech packs and PLM screens belong to PVH and Brandix and are confidential. I'm happy to walk through the process in an interview.</p>
+  </div>
+</section>
+
+<!-- ============ 05 CASES ============ -->
+<section id="cases">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">05</div>
+      <div>
+        <h2>Business cases and insight</h2>
+        <p>From my Master of Digital Business (EIT) and First Class Honours in Retail Marketing and Branding. Each one is a recommendation built from evidence, and I've presented my strategies to an assessment panel.</p>
+      </div>
+    </div>
+    <div class="cases">
+      <div class="case"><span class="big">3 options → 1</span><h3>Air New Zealand: strategy business case</h3><div class="meta">2026</div><p>Compared three strategic options in a weighted decision analysis; the recommended option scored 79/100. Built a 24-month roadmap to improve customer experience and operational efficiency.</p></div>
+      <div class="case"><span class="big">+25%</span><h3>Burger King NZ: digital marketing strategy</h3><div class="meta">2026</div><p>A campaign built on consumer insight, targeting +25% social engagement, 500+ customer-created posts and 1,500+ email subscribers in three months.</p></div>
+      <div class="case"><span class="big">78%</span><h3>Apparel export performance: quantitative research</h3><div class="meta">2024–2025</div><p>Built a regression model on 315 survey responses that explains 78% of the variation in export performance. It informed product and distribution strategy recommendations.</p></div>
+      <div class="case"><span class="big">15 studies</span><h3>AI and consumer behaviour in e-commerce</h3><div class="meta">2026 · systematic review</div><p>Identified trust and personalisation as key drivers of purchase and turned them into practical retail recommendations.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Let's talk about where your next growth sits.</h2>
+    <p>Based in Auckland and available now for full-time work, with unrestricted NZ work rights.</p>
+    <div class="btns" style="margin-top:22px">
+      <a class="btn primary" href="mailto:pragathidadigamuwa15@gmail.com?subject=Commercial%20Development%20Executive">pragathidadigamuwa15@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/pragathi-dadigamuwa" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="small">All work samples are illustrative recreations. Products, suppliers, prices and figures are fictional and don't come from any employer's or supplier's data. The tasks they show are ones I carried out at Big Barrel (2026) and Brandix (2023–2025).</p>
+  </div>
+</footer>
+
+</body>
+</html>
